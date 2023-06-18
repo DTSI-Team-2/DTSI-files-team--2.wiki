@@ -1,0 +1,1 @@
+[Ideate - ppt](https://docs.google.com/presentation/d/1vdbWeWAdl7z3XMPYxlHikhYO9cui0Myu/edit?usp=sharing&ouid=113629803875426547275&rtpof=true&sd=true)
